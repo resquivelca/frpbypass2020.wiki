@@ -1,8 +1,2 @@
-Welcome to the frpbypass2020 wiki!
-
-<!DOCTYPE html>
-<html lang="en-US"><body class="page-template-default page page-id-5486 wp-embed-responsive" data-rsssl="1" style="cursor: default;" aria-hidden="false">                                   
-<a href="https://www.samsung.com/vn/apps/galaxy-store/" data-wpel-link="external" target="_blank">GalaxyStore<li></li>
-<a href="intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end" data-wpel-link="internal">SearchBox</li><li>
-<a href="intent://com.android.settings/#Intent;scheme=android-app;end" data-wpel-link="internal">Settings <li></li>
-</body></html>
+<body class="page-template-default page page-id-5486 wp-embed-responsive" data-rsssl="1" style="cursor: default;" aria-hidden="false">                                   
+<div class="site-wrapper header-3 ceris-mobile-header-sticky"> <div class="site-content atbs-style-page-content-store"><div class="atbs-ceris-block atbs-ceris-block--fullwidth"><div class="container"><article class="post-5486 page type-page status-publish has-post-thumbnail hentry post--single"><div class="single-content"><div class="entry-content typography-copy"><ul><li><a href="https://www.samsung.com/vn/apps/galaxy-store/" data-wpel-link="external" target="_blank">Open <img src="https://addrom.com/wp-content/uploads/2020/09/galaxy-store.png" alt="Galaxy Store" height="16"></a></li><li><a href="intent://com.google.android.googlequicksearchbox/#Intent;scheme=android-app;end" data-wpel-link="internal">Open <img src="https://addrom.com/wp-content/uploads/2020/09/google-quick-search-box.png" alt="Google Quick Search Box"></a></li><li><a href="intent://com.android.settings/#Intent;scheme=android-app;end" data-wpel-link="internal">Open <img src="https://addrom.com/wp-content/uploads/2020/09/setting-app.png" alt="Setting App" height="16"> <strong><span class="has-inline-color has-black-color">Setting </span></strong><span class="has-inline-color has-black-color">App</span></a></li></ul></div></div></article></div></div></div></div></body>
